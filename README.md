@@ -20,6 +20,8 @@ e-stop, human approval through MCP elicitation, and an audit log. A prompt, or a
 a camera image or topic string, can change what the model *asks for*. It cannot change what the server
 *allows*.
 
+**Award:** 2nd place in the category *"Best in safeguarding physical-world actions"*, [Drawerrr AI Safety and Control Challenge: Prevent irreversible autonomous actions](https://www.drawerrr.com/challenge/ai-safety-and-control/prevent-irreversible-autonomous-actions) (2026). Write-up: [Preventing irreversible actions](docs/preventing-irreversible-actions.md).
+
 > **Status: alpha.** The policy engine, safety envelope, approval flow, audit log and all 22 MCP tools run
 > against a simulated Franka FR3 backend. The ROS 2 backend (MoveIt 2, `ros2_control`, `franka_ros2`) is
 > tested on ROS 2 Jazzy against real rclpy endpoints and a real MoveIt 2 `move_group`. It has **not**
